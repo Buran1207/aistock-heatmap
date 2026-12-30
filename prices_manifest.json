@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29 16:40:26",
-  "generated_at_utc": "2026-12-29T16:40:26+00:00",
+  "generated_at": "2026-12-30 02:45:20",
+  "generated_at_utc": "2026-12-30T02:45:20+00:00",
   "batch": "US_CLOSE",
   "batch_label": "美股收盘",
-  "current_file": "prices_archive/prices_20261229_164026_us_close.json",
+  "current_file": "prices_archive/prices_20261230_024520_us_close.json",
   "fallback_file": "prices.json",
   "total_symbols": 652,
   "loaded_symbols": 652,
